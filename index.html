@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pide tu Kit Verano Protegido | Botica Santa Rosa</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header"><div class="wrap"><span class="brand">✚ Botica Santa Rosa</span></div></header>
+  <main class="wrap">
+    <h1>Pide tu Kit Verano Protegido</h1>
+    <section class="card kit" aria-labelledby="kit-title">
+      <h2 id="kit-title"></h2>
+      <p>Tu kit ya viene armado e incluye</p>
+      <ul id="contents"></ul>
+      <p class="savings" id="savings"></p>
+    </section>
+    <section class="card" aria-labelledby="order-title">
+      <h2 id="order-title">Arma tu pedido</h2>
+      <label for="quantity">¿Cuántos kits?</label>
+      <select id="quantity"></select>
+      <fieldset>
+        <legend>Entrega</legend>
+        <label class="choice"><input type="radio" name="delivery" value="pickup" checked> Recojo en tienda</label>
+        <label class="choice"><input type="radio" name="delivery" value="delivery"> Delivery</label>
+      </fieldset>
+      <div id="district-field" hidden>
+        <label for="district">Distrito</label>
+        <select id="district"></select>
+      </div>
+      <button id="preview" type="button">Ver mi pedido</button>
+    </section>
+    <section class="card" id="summary" aria-labelledby="summary-title" hidden tabindex="-1">
+      <h2 id="summary-title">Resumen de tu pedido</h2>
+      <dl>
+        <div><dt>Cantidad</dt><dd id="sum-quantity"></dd></div>
+        <div><dt>Subtotal</dt><dd id="sum-subtotal"></dd></div>
+        <div><dt>Envío</dt><dd id="sum-shipping"></dd></div>
+        <div class="total"><dt>Total</dt><dd id="sum-total"></dd></div>
+      </dl>
+      <a id="whatsapp" class="whatsapp" target="_blank" rel="noopener noreferrer">Pedir por WhatsApp</a>
+    </section>
+    <footer class="notice">Precios referenciales. Consulta con nuestro químico farmacéutico. Esta página no reemplaza una consulta médica.</footer>
+  </main>
+</body>
+</html>

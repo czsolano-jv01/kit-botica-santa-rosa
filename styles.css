@@ -1,0 +1,33 @@
+:root { color-scheme: light; --mint: #7FD1B9; --dark: #2E3A3F; --green: #087451; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f2f8f6; color: var(--dark); font: 1.125rem/1.55 system-ui, sans-serif; }
+.wrap { width: min(100% - 2rem, 42rem); margin-inline: auto; }
+.header { background: var(--mint); padding: 1rem 0; }
+.brand { font-size: 1.45rem; font-weight: 800; }
+main { padding-block: 1.5rem 2.5rem; }
+h1 { font-size: clamp(1.8rem, 6vw, 2.7rem); line-height: 1.15; margin: 0 0 1.4rem; }
+h2 { font-size: 1.5rem; line-height: 1.25; margin: 0 0 1rem; }
+.card { background: white; border: 1px solid #c8ddd6; border-radius: 1rem; padding: clamp(1rem, 4vw, 1.7rem); margin-bottom: 1rem; }
+.kit { border-top: .4rem solid var(--mint); }
+p { margin: .6rem 0; }
+ul { padding-left: 1.5rem; }
+li { margin-block: .35rem; }
+.savings, .notice { background: #e3f5ef; border-radius: .65rem; padding: .85rem; }
+.savings { font-weight: 700; }
+label, legend { font-weight: 650; }
+select, button, .whatsapp { font: inherit; min-height: 3.2rem; border-radius: .65rem; }
+select { display: block; width: 100%; padding: .65rem; margin: .4rem 0 1rem; color: var(--dark); background: white; border: 1px solid #849b92; }
+fieldset { border: 0; padding: 0; margin: 0 0 1rem; }
+legend { margin-bottom: .4rem; }
+.choice { display: flex; align-items: center; gap: .7rem; padding: .7rem; border: 1px solid #c8ddd6; border-radius: .65rem; margin-bottom: .5rem; }
+input[type=radio] { width: 1.3rem; height: 1.3rem; accent-color: var(--green); }
+button, .whatsapp { width: 100%; display: block; border: 0; padding: .8rem; font-weight: 750; text-align: center; cursor: pointer; }
+button { color: var(--dark); background: var(--mint); }
+.whatsapp { background: var(--green); color: white; text-decoration: none; }
+:focus-visible { outline: 3px solid #17634d; outline-offset: 3px; }
+dl { margin: 0 0 1rem; }
+dl div { display: flex; justify-content: space-between; gap: 1rem; padding: .45rem 0; }
+dd { margin: 0; font-weight: 650; }
+.total { border-top: 2px solid #c8ddd6; margin-top: .4rem; font-size: 1.3rem; font-weight: 800; }
+.notice { border: 1px solid #a6cdbf; }
+[hidden] { display: none !important; }
